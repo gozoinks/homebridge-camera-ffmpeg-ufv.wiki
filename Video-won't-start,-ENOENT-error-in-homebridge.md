@@ -1,6 +1,8 @@
 # Problem
 
-I get this error on the homebridge console when trying to view a camera on an iOS device:
+Video won't start, but snapshots load without error.
+
+This error appears on the homebridge console when trying to view a camera on an iOS device:
 
 ```
 events.js:160 throw er; // Unhandled 'error' event ^ 
@@ -11,9 +13,6 @@ at onErrorNT (internal/child_process.js:367:16)
 at _combinedTickCallback (internal/process/next_tick.js:80:11) 
 at process._tickCallback (internal/process/next_tick.js:104:9)
 ```
-
-The still image loads and updates without error.
-
 
 # Solution
 
